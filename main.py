@@ -1,16 +1,16 @@
 import os
 
-LINE = (
-    "Sorry I'm late: I was held up by a man in my hallway who looks "
-    "exactly like me, wouldn't put his shoes on, and then blamed me "
-    "for the delay."
+ENTRY = (
+    "Sorry I'm late — a man kept me talking at my front door for twenty "
+    "minutes and would not take the hint. It was me, rehearsing this "
+    "excuse out loud."
 )
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+        f.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
